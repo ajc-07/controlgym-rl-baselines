@@ -211,6 +211,12 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+# Local smoke tests and scratch debugging scripts
+testing/
+
+# Generated experiment data, checkpoints, and plots
+results/
+
 # PyPI configuration file
 .pypirc
 

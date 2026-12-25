@@ -1,0 +1,9 @@
+{
+  "episodes": 150,
+  "gamma": 0.99,
+  "learning_rate": 0.0003,
+  "hidden_dim": 64,
+  "eval_every": 15,
+  "eval_episodes": 5,
+  "baseline": true
+}
